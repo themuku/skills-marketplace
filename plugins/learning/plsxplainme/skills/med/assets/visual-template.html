@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blood flow through the heart</title>
+<style>
+  :root { color-scheme: light dark; font: 1rem/1.5 system-ui, sans-serif }
+  body { max-width: 42rem; margin: auto; padding: 1rem }
+  ol { padding-inline-start: 2rem }
+  li { padding: .4rem; border: 2px solid transparent; border-radius: .4rem }
+  li[aria-current="step"] { border-color: #1685cf; font-weight: bold }
+  button { font: inherit; padding: .4rem .8rem; margin: .2rem }
+  :focus-visible { outline: 3px solid #1685cf; outline-offset: 2px }
+</style>
+<main>
+  <h1>Blood flow through the heart</h1>
+  <p>A simplified route. Follow the blood from the body to the lungs and back.</p>
+  <ol id="route">
+    <li>Body → right atrium</li>
+    <li>Right atrium → right ventricle</li>
+    <li>Right ventricle → lungs</li>
+    <li>Lungs → left atrium</li>
+    <li>Left atrium → left ventricle</li>
+    <li>Left ventricle → body</li>
+  </ol>
+  <div id="controls" hidden>
+    <button id="prev" type="button">Previous</button>
+    <button id="next" type="button">Next</button>
+    <p id="status" aria-live="polite"></p>
+  </div>
+</main>
+<script>
+  const steps = [...document.querySelectorAll('#route li')];
+  const prev = document.querySelector('#prev');
+  const next = document.querySelector('#next');
+  let index = 0;
+  function show() {
+    steps.forEach((step, i) => {
+      if (i === index) step.setAttribute('aria-current', 'step');
+      else step.removeAttribute('aria-current');
+    });
+    prev.disabled = index === 0;
+    next.disabled = index === steps.length - 1;
+    document.querySelector('#status').textContent = 'Step ' + (index + 1) + ' of ' + steps.length + ': ' + steps[index].textContent;
+  }
+  prev.addEventListener('click', () => { if (index > 0) { index--; show(); } });
+  next.addEventListener('click', () => { if (index < steps.length - 1) { index++; show(); } });
+  document.querySelector('#controls').hidden = false;
+  show();
+</script>
+</html>

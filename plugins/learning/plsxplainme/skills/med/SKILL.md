@@ -17,6 +17,12 @@ Follow the requested language, then the current teaching conversation. An Englis
 - After a substantial lesson, offer one optional recall question. Wait for the attempt before revealing the answer. Address the reasoning behind a mistake with a different example. If asked to quiz or run a session, use plsxplainme:exam when available. Carry over the selected learner, language, topic and actual materials. A request to quiz alone leaves the mode open. If exam is unavailable, offer a short in-chat question.
 - For a guide, follow the requested format. Use the appropriate text direction for the selected language and keep mixed-language labels readable.
 
+## Show the mechanism when useful
+
+- For spatial relationships, changing variables, sequences or comparisons, consider a labeled diagram, stepper, toggle or slider. Use one when manipulating it helps the learner predict or explain a finding. Keep narrow questions in text when a visual adds little.
+- If the host provides a supported interactive UI tool, use its actual interface. Otherwise offer a self-contained interactive HTML lesson when interaction would help; create it directly if requested or clearly useful. See [interactive visuals](references/interactive-visuals.md) and the [offline template](assets/visual-template.html). In chat without a suitable renderer, use a labeled text diagram or guide the learner through one step at a time. Never present raw UI JSON as a rendered component.
+- Introduce what to change and what to notice. Keep labels in the teaching language, explain the same relationship in text, and preserve source anchors. Mark simplified models as illustrative; do not imply they calculate a diagnosis or treatment.
+
 ## Ground the explanation
 
 Use supplied material as the teaching anchor. Cite the page, slide or figure when available. For uploaded PDFs use MarkItDown if available, otherwise say so and use the best available PDF reader. Inspect original visuals for ECGs, histology and diagrams. Describe the visible evidence, location and relevant labels before interpreting. Mention missing scale, leads or resolution if consequential. Never infer unseen details from extracted text.
