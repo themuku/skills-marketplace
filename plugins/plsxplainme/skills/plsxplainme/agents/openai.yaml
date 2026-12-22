@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plsxplainme"
+  short_description: "Personalized walkthroughs of existing code"
+  default_prompt: "Use $plsxplainme to walk me through this project."

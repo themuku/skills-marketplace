@@ -1,0 +1,11 @@
+{
+  "name": "plsxplainme",
+  "version": "1.0.1",
+  "description": "Explore code, learn medicine and practice for exams with separate learner preferences.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Plsxplainme",
+    "shortDescription": "Code walkthroughs, medical lessons and exam practice",
+    "category": "Productivity"
+  }
+}
