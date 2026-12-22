@@ -17,11 +17,13 @@ codex plugin add plsxplainme@skills-marketplace
 
 ### Documentation
 
-- [Plsdocsme](plugins/documentation/plsdocsme/) — starter template for a documentation skill.
+- [Plsdocsme](plugins/documentation/plsdocsme/skills/plsdocsme/SKILL.md) helps you plan, write, and maintain project docs with optional diagrams, use cases, and examples.
 
 ```bash
 codex plugin add plsdocsme@skills-marketplace
 ```
+
+Try “Use `$plsdocsme:plsdocsme` to plan docs for engineers integrating this service. Give me a short outline and let me choose which flows and diagrams to include before drafting.”
 
 ## Add a plugin
 

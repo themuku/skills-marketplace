@@ -1,11 +1,11 @@
 {
   "name": "plsdocsme",
-  "version": "0.1.0",
-  "description": "A template for a documentation skill.",
+  "version": "0.2.0",
+  "description": "Plan, research, write, review, and maintain technical and product documentation.",
   "skills": "./skills/",
   "interface": {
     "displayName": "Plsdocsme",
-    "shortDescription": "Documentation skill template",
+    "shortDescription": "Plan, write, and maintain project docs",
     "category": "Productivity"
   }
 }
