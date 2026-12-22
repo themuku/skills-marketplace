@@ -1,0 +1,11 @@
+{
+  "name": "plsdocsme",
+  "version": "0.1.0",
+  "description": "A template for a documentation skill.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Plsdocsme",
+    "shortDescription": "Documentation skill template",
+    "category": "Productivity"
+  }
+}

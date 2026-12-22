@@ -1,10 +1,32 @@
 {
   "name": "skills-marketplace",
-  "interface": { "displayName": "Skills Marketplace" },
-  "plugins": [{
-    "name": "plsxplainme",
-    "source": { "source": "local", "path": "./plugins/plsxplainme" },
-    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
-    "category": "Productivity"
-  }]
+  "interface": {
+    "displayName": "Skills Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "plsxplainme",
+      "source": {
+        "source": "local",
+        "path": "./plugins/learning/plsxplainme"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "plsdocsme",
+      "source": {
+        "source": "local",
+        "path": "./plugins/documentation/plsdocsme"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
 }
